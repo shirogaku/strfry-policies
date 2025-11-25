@@ -1,0 +1,5 @@
+# This file contains a list of banned keywords, one per line.
+# The matching is case-insensitive.
+# Example:
+# spam
+# bitcoin
